@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1030" viewBox="0 0 720 1030" font-family="DejaVu Sans, sans-serif" fill="#163149">
+<title>Prueba de cierre desde tres posiciones</title>
+<rect width="720" height="1030" fill="#f3f6f7"/>
+<rect width="720" height="170" fill="#163149"/>
+<text x="36" y="46" font-size="21" fill="#88e3ce" font-weight="bold">PUERTA DE DOS HOJAS   /   VISTA SUPERIOR</text>
+<text x="34" y="102" font-size="41" font-weight="bold" fill="white">Prueba de cierre</text>
+<text x="36" y="143" fill="white" font-size="23">Fija la hoja pasiva y despeja el recorrido.</text>
+<circle cx="45" cy="210" r="9"/><text x="64" y="217" font-size="21">Bisagra</text>
+<path d="M183 210h52" stroke="#008372" stroke-width="9"/><text x="247" y="217" font-size="21">Hoja abierta</text>
+<path d="M420 210h52" stroke="#526778" stroke-width="4" stroke-dasharray="7 5"/><text x="482" y="217" font-size="21">Posición cerrada</text>
+<g transform="translate(30 242)">
+<rect width="660" height="198" rx="19" fill="white"/>
+<g transform="translate(44 168)"><path d="M0 0H147" stroke="#526778" stroke-width="4" stroke-dasharray="7 5"/>
+<path d="M0 0H140" transform="rotate(-90)" stroke="#008372" stroke-width="11"/><circle r="10"/></g>
+<text x="226" y="57" font-size="43" fill="#007664" font-weight="bold">90°</text>
+<text x="226" y="100" font-size="26" font-weight="bold">Apertura amplia</text>
+<text x="226" y="141" font-size="23">¿Se frena o roza en algún</text>
+<text x="226" y="171" font-size="23">punto del recorrido?</text></g><g transform="translate(30 455)">
+<rect width="660" height="198" rx="19" fill="white"/>
+<g transform="translate(44 168)"><path d="M0 0H147" stroke="#526778" stroke-width="4" stroke-dasharray="7 5"/>
+<path d="M0 0H140" transform="rotate(-45)" stroke="#008372" stroke-width="11"/><circle r="10"/></g>
+<text x="226" y="57" font-size="43" fill="#007664" font-weight="bold">45°</text>
+<text x="226" y="100" font-size="26" font-weight="bold">A media apertura</text>
+<text x="226" y="141" font-size="23">¿Se para siempre en el</text>
+<text x="226" y="171" font-size="23">mismo sitio?</text></g><g transform="translate(30 668)">
+<rect width="660" height="198" rx="19" fill="white"/>
+<g transform="translate(44 168)"><path d="M0 0H147" stroke="#526778" stroke-width="4" stroke-dasharray="7 5"/>
+<path d="M0 0H140" transform="rotate(-10)" stroke="#008372" stroke-width="11"/><circle r="10"/></g>
+<text x="226" y="57" font-size="43" fill="#007664" font-weight="bold">10°</text>
+<text x="226" y="100" font-size="26" font-weight="bold">Casi cerrada</text>
+<text x="226" y="141" font-size="23">¿El pestillo encaja sin</text>
+<text x="226" y="171" font-size="23">darle impulso?</text></g>
+<text x="36" y="915" font-size="23" font-weight="bold">Suelta la hoja sin empujarla. Evita las rachas.</text>
+<text x="36" y="953" font-size="22">Anota si había viento y si la hoja se detuvo</text>
+<text x="36" y="984" font-size="22">antes del contacto, rebotó o quedó enganchada.</text></svg>
